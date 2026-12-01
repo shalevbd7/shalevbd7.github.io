@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shalev Ben David | Full Stack Developer</title>
+    <meta name="description" content="Shalev Ben David — Full Stack Developer (TypeScript, Node.js, Vue/Nuxt, Next.js). B2B commerce, marketplaces, RBAC, webhooks and integrations." />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -491,6 +492,24 @@
       .md-list { margin-left: 20px; }
       .md-strong { color: #ce9178; font-weight: bold; }
 
+      /* Experience timeline */
+      .xp-block { margin: 18px 0 18px 40px; max-width: 900px; }
+      .xp-head { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; border-bottom:1px solid #3e3e42; padding-bottom:6px; margin-bottom:10px; }
+      .xp-role { color:#4ec9b0; font-weight:bold; font-size:16px; }
+      .xp-date { color:#858585; font-size:12px; }
+      .xp-sub { color:#dcdcaa; font-size:13px; margin:14px 0 6px; }
+      .xp-sub small { color:#858585; }
+      .xp-list { margin-left:18px; color:#cccccc; font-size:13px; }
+      .xp-list li { margin:5px 0; line-height:1.55; }
+      .xp-list b { color:#9cdcfe; font-weight:normal; }
+      .stat-row { display:flex; flex-wrap:wrap; gap:12px; margin:15px 0; }
+      .stat { background:#252526; border:1px solid #3c3c3c; border-radius:4px; padding:10px 14px; min-width:150px; }
+      .stat .n { color:#4ec9b0; font-size:20px; font-weight:bold; }
+      .stat .l { color:#858585; font-size:11px; }
+      .skill-group { margin:6px 0; }
+      .skill-group .tech-badge { display:inline-block; margin:3px 3px 0 0; font-size:12px; }
+      @media (max-width: 768px) { .xp-block { margin:10px; } .line { white-space: pre-wrap; } }
+
       /* Terminal */
       .terminal-area {
         height: 30px; /* Collapsed state */
@@ -626,6 +645,12 @@
           <i class="fas fa-th-large"></i>
         </div>
         <div class="bottom">
+          <div class="icon" onclick="window.open('https://www.linkedin.com/in/shalev-ben-david-501660384','_blank')" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </div>
+          <div class="icon" onclick="window.open('https://github.com/shalevbd7','_blank')" title="GitHub">
+            <i class="fab fa-github"></i>
+          </div>
           <div class="icon" onclick="window.location.href='mailto:shalevbd7@gmail.com'" title="Send Email">
             <i class="far fa-envelope"></i>
           </div>
@@ -653,6 +678,9 @@
             </div>
             <div class="file" onclick="openFile('about')">
               <i class="fab fa-js-square ts-icon"></i> about.ts
+            </div>
+            <div class="file" onclick="openFile('experience')">
+              <i class="fab fa-js-square ts-icon"></i> experience.ts
             </div>
             <div class="file" onclick="openFile('projects')">
               <i class="fas fa-code json-icon"></i> projects.json
@@ -726,6 +754,9 @@
           <div class="tab" id="tab-about" onclick="openFile('about')">
             <i class="fab fa-js-square ts-icon"></i> about.ts <span class="tab-close" onclick="closeTab(event, 'about')">×</span>
           </div>
+          <div class="tab" id="tab-experience" onclick="openFile('experience')">
+            <i class="fab fa-js-square ts-icon"></i> experience.ts <span class="tab-close" onclick="closeTab(event, 'experience')">×</span>
+          </div>
           <div class="tab" id="tab-projects" onclick="openFile('projects')">
             <i class="fas fa-code json-icon"></i> projects.json <span class="tab-close" onclick="closeTab(event, 'projects')">×</span>
           </div>
@@ -744,36 +775,101 @@
         <div class="content-wrapper">
           
           <div id="empty-state" class="empty-state">
-            <i class="fab fa-react" style="color:#252526;"></i>
+            <i class="fab fa-vuejs" style="color:#252526;"></i>
             <p>Select a file from the Explorer to start.</p>
           </div>
 
           <div id="content-readme" class="code-content active">
              <div class="md-h1">Shalev Ben David</div>
-             <div class="md-p"><span class="md-strong">Full Stack Web Developer</span> | MERN Stack Specialist</div>
+             <div class="md-p"><span class="md-strong">Full Stack Developer</span> @ WeDev &nbsp;|&nbsp; TypeScript · Node.js · Vue / Nuxt · Next.js</div>
              <hr style="border: 0; border-top: 1px solid #3e3e42; margin: 15px 0;">
-             
+
              <div class="md-h2">👋 About Me</div>
-             <div class="md-p">Motivated Full Stack Developer with hands-on experience building end-to-end web applications using the MERN stack. Strong ability to design complex system architectures, from database modeling to responsive UI.</div>
-             <div class="md-p">Currently working as a banker at Mizrahi Tefahot while transitioning into full-time development.</div>
+             <div class="md-p">Full Stack Developer owning production <span class="md-strong">B2B commerce</span> and <span class="md-strong">marketplace</span> projects end to end, from client requirements to release.</div>
+             <div class="md-p">I work directly with clients as the lead developer on two major projects: breaking down requirements, closing spec gaps, building the solution across frontend, backend and integrations, and handling SLA production issues.</div>
+             <div class="md-p">Focus areas: RBAC and authentication, webhook-driven workflows, ERP / warehouse integrations, and hardening existing codebases.</div>
+
+             <div class="stat-row">
+               <div class="stat"><div class="n">2</div><div class="l">major client projects I lead</div></div>
+               <div class="stat"><div class="n">E2E</div><div class="l">requirements → release</div></div>
+               <div class="stat"><div class="n">B2B</div><div class="l">commerce & marketplace</div></div>
+               <div class="stat"><div class="n">IDF</div><div class="l">team leader 2022–2025</div></div>
+             </div>
 
              <div class="md-h3">🛠 Core Tech Stack</div>
              <ul class="md-list">
-               <li><span class="md-strong">Frontend:</span> React.js, Angular, TypeScript, Tailwind CSS, Zustand</li>
-               <li><span class="md-strong">Backend:</span> Node.js, Express, Python, Java</li>
-               <li><span class="md-strong">Database:</span> MongoDB, MySQL, Firebase</li>
-               <li><span class="md-strong">Tools:</span> Docker, Git, JWT, Socket.IO</li>
+               <li><span class="md-strong">Languages:</span> TypeScript, JavaScript, HTML, CSS</li>
+               <li><span class="md-strong">Frontend:</span> Vue 3, Nuxt, React, Tailwind CSS</li>
+               <li><span class="md-strong">Backend:</span> Node.js, Express, Next.js, REST, GraphQL, webhooks, cron jobs</li>
+               <li><span class="md-strong">Data & Auth:</span> MongoDB, Mongoose, Firebase, RBAC, JWT / OTP, rate limiting</li>
+               <li><span class="md-strong">Cloud & Tools:</span> AWS (CodePipeline, CloudWatch, Secrets Manager), Google Maps Platform, CI/CD, Git, Make</li>
+               <li><span class="md-strong">Integrations:</span> ERP (Priority, SAP), warehouse / logistics, payment gateways, WhatsApp & email</li>
+             </ul>
+
+             <div class="md-h3">📂 Quick Navigation</div>
+             <ul class="md-list">
+               <li><a href="#" class="md-link" onclick="openFile('experience');return false;">experience.ts</a> — what I build at work</li>
+               <li><a href="#" class="md-link" onclick="openFile('projects');return false;">projects.json</a> — freelance & independent work</li>
+               <li><a href="CV-Shalev Ben David.pdf" download class="md-link">CV.pdf</a> — one-page résumé</li>
              </ul>
 
              <div class="md-h3">📞 Contact</div>
              <div class="md-p">
                Phone: 055-2273100 <br>
                Email: <a href="mailto:shalevbd7@gmail.com" class="md-link">shalevbd7@gmail.com</a> <br>
-               GitHub: <a href="https://github.com/shalevbd7" target="_blank" class="md-link">shalevbd7</a>
+               LinkedIn: <a href="https://www.linkedin.com/in/shalev-ben-david-501660384" target="_blank" class="md-link">Shalev Ben David</a> <br>
+               GitHub: <a href="https://github.com/shalevbd7" target="_blank" class="md-link">shalevbd7</a> <br>
+               Location: Ashkelon, Israel (open to hybrid / Center)
              </div>
           </div>
 
           <div id="content-about" class="code-content"></div>
+
+          <div id="content-experience" class="code-content">
+            <div class="line"><span class="num">1</span><span class="comment">// Client names omitted for confidentiality</span></div>
+            <div class="line"><span class="num">2</span><span class="keyword">export const</span>&nbsp;<span class="var">experience</span> = [<span class="var">wedev</span>, <span class="var">mizrahiTefahot</span>, <span class="var">idf</span>];</div>
+
+            <div class="xp-block">
+              <div class="xp-head"><span class="xp-role">Full Stack Developer · WeDev</span><span class="xp-date">02/2026 – Present</span></div>
+              <ul class="xp-list">
+                <li>Lead developer on <b>2 major client projects</b>: own client communication, requirements, task breakdown and delivery end to end.</li>
+              </ul>
+
+              <div class="xp-sub">▸ Enterprise B2B commerce platform <small>// Next.js app server on AWS · Node.js · GraphQL Admin API · REST · JavaScript</small></div>
+              <ul class="xp-list">
+                <li>Co-built the platform foundation and implemented <b>layered RBAC</b> (company → location → user role) using custom metadata, catalog rules and client/server guards, serving 3 role-based experiences on one codebase for 2 brands.</li>
+                <li>Designed and led a <b>booking service</b> on the app server: REST endpoints for availability and registrations, GraphQL inventory queries, and <b>draft orders</b> that reserve a seat at sign-up to prevent overselling at checkout.</li>
+                <li>Built <b>webhook-driven waitlist automation</b>: HMAC-verified, idempotent inventory webhooks allocate freed seats to the next customer; a <b>cron job</b> expires unpaid draft orders and cascades the seat.</li>
+                <li>Built the <b>ERP / warehouse integration (Priority)</b> solo: Basic-Auth-secured inbound endpoints and outbound order sync; debugged a partial-pick refund mismatch by replaying the message flow, with the fix ready before the vendor call.</li>
+              </ul>
+
+              <div class="xp-sub">▸ Transportation marketplace <small>// TypeScript monorepo · Vue 3 · Nuxt · Node.js · Express · MongoDB · AWS CodePipeline</small></div>
+              <ul class="xp-list">
+                <li>Rebuilt <b>OTP authentication</b>: rate limiting with 15-minute lockout, removed the OTP leaked in API responses, secured unauthenticated endpoints and added role- and session-based <b>route guards</b>.</li>
+                <li>Refactored the <b>user data model</b> from conflicting boolean flags (isAdmin / isSupplier) to separate customer, supplier and admin records per identity, enabling clean multi-role accounts.</li>
+                <li>Building a <b>B2B module end to end</b>: new MongoDB schemas, Express APIs and a Tailwind UI in Nuxt, including net-terms billing and commission logic; redesigned existing portal and admin screens.</li>
+                <li>Implemented <b>email & WhatsApp notifications</b> triggered by webhooks and business events (Make, Flashy); resolved SLA production tickets and shipped releases via <b>CI/CD (CodePipeline)</b>.</li>
+              </ul>
+            </div>
+
+            <div class="xp-block">
+              <div class="xp-head"><span class="xp-role">Banker · Mizrahi Tefahot Bank</span><span class="xp-date">02/2025 – 02/2026</span></div>
+              <ul class="xp-list"><li>Client-facing role in a regulated financial environment.</li></ul>
+            </div>
+
+            <div class="xp-block">
+              <div class="xp-head"><span class="xp-role">Team Leader & Operations · IDF</span><span class="xp-date">2022 – 2025</span></div>
+              <ul class="xp-list"><li>Led an operator team analyzing real-time radar and localization data and issuing immediate civilian-safety alerts.</li></ul>
+            </div>
+
+            <div class="xp-block">
+              <div class="xp-head"><span class="xp-role">Education</span><span class="xp-date"></span></div>
+              <ul class="xp-list">
+                <li><b>Full Stack Developer Certification</b>, Technion (02/2025 – 09/2025) — 320-hour intensive: MERN & MEAN, React extension.</li>
+                <li><b>High School Diploma with Honors</b>, Yeshiva Bnei Akiva Lapid — Electronics & Computer Systems (10 units), avg. 103.8.</li>
+              </ul>
+            </div>
+          </div>
 
           <div id="content-settings" class="code-content">
             <div class="line"><span class="num">1</span>{</div>
@@ -788,8 +884,9 @@
             <div class="line"><span class="num">10</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">"underPressure"</span>: <span class="string">"Calm (IDF Trained)"</span></div>
             <div class="line"><span class="num">11</span>&nbsp;&nbsp;},</div>
             <div class="line"><span class="num">12</span>&nbsp;&nbsp;<span class="prop">"terminal.integrated.coffee"</span>: <span class="string">"Required"</span>,</div>
-            <div class="line"><span class="num">13</span>&nbsp;&nbsp;<span class="prop">"git.commitMessage"</span>: <span class="string">"Always clean and descriptive"</span></div>
-            <div class="line"><span class="num">14</span>}</div>
+            <div class="line"><span class="num">13</span>&nbsp;&nbsp;<span class="prop">"git.commitMessage"</span>: <span class="string">"Always clean and descriptive"</span>,</div>
+            <div class="line"><span class="num">14</span>&nbsp;&nbsp;<span class="prop">"workflow.ownership"</span>: <span class="string">"Requirements → code review → QA → release"</span></div>
+            <div class="line"><span class="num">15</span>}</div>
           </div>
 
           <div id="content-projects" class="code-content">
@@ -845,6 +942,7 @@
             <div><span class="log-info">➜  portfolio</span> <span class="log-warn">git:(main)</span> npm start</div>
             <div class="log-success">✔ Compiled successfully.</div>
             <div>Listening on http://localhost:3000</div>
+            <div class="log-info">Tip: open experience.ts to see what I build at work.</div>
             <div><span class="log-info">➜  portfolio</span> <span class="log-warn">git:(main)</span> <span class="blink">_</span></div>
           </div>
         </div>
@@ -860,7 +958,7 @@
       <div style="display:flex;">
         <div class="status-item" id="cursor-pos">Ln 1, Col 1</div>
         <div class="status-item">UTF-8</div>
-        <div class="status-item">TypeScript React</div>
+        <div class="status-item">TypeScript Vue</div>
         <div class="status-item"><i class="fas fa-bell"></i></div>
       </div>
     </div>
@@ -873,67 +971,28 @@
       const projectsData = `[
   {
     "id": "PROJ-01",
-    "alias": "Chatty_Messaging_Engine",
-    "architecture": "Event-Driven / Real-Time",
-    "core_features": {
-      "communication": "Bi-directional WebSocket pipeline (Socket.IO)",
-      "latency": "Optimized for sub-100ms message delivery",
-      "security": "Stateless JWT Auth & HttpOnly Cookie storage",
-      "state_management": "Zustand (Global Store for live user presence)"
+    "alias": "Catering_Business_Platform",
+    "type": "Freelance / client project",
+    "problem": "Owner needed a premium web presence she can update without a developer",
+    "solution": {
+      "frontend": "Responsive premium mini-site",
+      "admin": "Custom admin panel for owner-managed content",
+      "backend": "Firebase (hosting, data, auth)"
     },
-    "tech_stack": [
-      "Node.js",
-      "Express",
-      "MongoDB (Mongoose)",
-      "React.js",
-      "TailwindCSS"
-    ],
-    "deployment": {
-      "status": "Production",
-      "platform": "Render",
-      "repo_link": "github.com/shalevbd7/fullstack-chat-app"
-    }
+    "tech_stack": ["JavaScript", "Firebase", "HTML", "CSS"],
+    "deployment": { "status": "Production", "url": "mayush-c0182.web.app" }
   },
   {
     "id": "PROJ-02",
-    "alias": "Fitness_Analytics_Platform",
-    "architecture": "RESTful API / MVC Pattern",
-    "core_features": {
-      "data_handling": "Complex aggregation pipelines for progress analytics",
-      "scalability": "Modular schema design for user growth",
-      "ux_optimization": "Responsive SPA with dynamic data visualization",
-      "access_control": "Secure session management"
+    "alias": "Fertility_Treatment_Companion",
+    "type": "Independent product",
+    "problem": "Treatment protocols are complex, time-sensitive and hard to follow",
+    "solution": {
+      "timeline": "Personal treatment timeline",
+      "reminders": "Medication reminders",
+      "guidance": "Stage-by-stage explanations"
     },
-    "tech_stack": [
-      "React (Hooks)",
-      "Node.js API",
-      "NoSQL Database"
-    ],
-    "deployment": {
-      "status": "Production",
-      "platform": "Render",
-      "repo_link": "github.com/shalevbd7/fitness-app"
-    }
-  },
-  {
-    "id": "PROJ-03",
-    "alias": "Enterprise_Media_System",
-    "architecture": "N-Tier Layered (Controller-Service-DAL)",
-    "core_features": {
-      "design_pattern": "Strict separation of concerns (SoC)",
-      "authorization": "Granular RBAC (Role-Based Access Control)",
-      "backend_logic": "Service-oriented business logic layer",
-      "extensibility": "Microservices-ready structure"
-    },
-    "tech_stack": [
-      "React.js",
-      "Express.js",
-      "MongoDB"
-    ],
-    "deployment": {
-      "status": "Development",
-      "repo_link": "github.com/shalevbd7/movie-web"
-    }
+    "deployment": { "status": "Production" }
   }
 ]
 
@@ -973,10 +1032,10 @@
           '&nbsp;&nbsp;<span class="prop">name</span>: <span class="string">"Shalev Ben David"</span>,'
         );
         add(
-          '&nbsp;&nbsp;<span class="prop">role</span>: <span class="string">"Full Stack Developer"</span>,'
+          '&nbsp;&nbsp;<span class="prop">role</span>: <span class="string">"Full Stack Developer @ WeDev"</span>,'
         );
         add(
-          '&nbsp;&nbsp;<span class="prop">location</span>: <span class="string">"Israel"</span>,'
+          '&nbsp;&nbsp;<span class="prop">location</span>: <span class="string">"Ashkelon, Israel (open to hybrid / Center)"</span>,'
         );
         add(
           '&nbsp;&nbsp;<span class="prop">isOpenToWork</span>: <span class="bool">true</span>,'
@@ -995,15 +1054,12 @@
         }
 
         add('&nbsp;&nbsp;<span class="prop">hardSkills</span>: {');
-        add(
-          '&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">frontend</span>: [<span class="string">"React"</span>, <span class="string">"Angular"</span>, <span class="string">"Tailwind"</span>],'
-        );
-        add(
-          '&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">backend</span>: [<span class="string">"Node.js"</span>, <span class="string">"Python"</span>, <span class="string">"C#"</span>],'
-        );
-        add(
-          '&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">database</span>: [<span class="string">"MongoDB"</span>, <span class="string">"MySQL"</span>]'
-        );
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">languages</span>: [<span class="string">"TypeScript"</span>, <span class="string">"JavaScript"</span>],');
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">frontend</span>: [<span class="string">"Vue 3"</span>, <span class="string">"Nuxt"</span>, <span class="string">"React"</span>, <span class="string">"Tailwind"</span>],');
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">backend</span>: [<span class="string">"Node.js"</span>, <span class="string">"Express"</span>, <span class="string">"Next.js"</span>, <span class="string">"REST"</span>, <span class="string">"GraphQL"</span>, <span class="string">"Webhooks"</span>],');
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">data</span>: [<span class="string">"MongoDB"</span>, <span class="string">"Firebase"</span>],');
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">security</span>: [<span class="string">"RBAC"</span>, <span class="string">"JWT"</span>, <span class="string">"OTP"</span>, <span class="string">"Rate limiting"</span>],');
+        add('&nbsp;&nbsp;&nbsp;&nbsp;<span class="prop">cloud</span>: [<span class="string">"AWS CodePipeline"</span>, <span class="string">"CloudWatch"</span>, <span class="string">"Secrets Manager"</span>]');
         add("&nbsp;&nbsp;}");
         add("};");
         add("");
@@ -1022,7 +1078,7 @@
         // 1. Sidebar active state
         document.querySelectorAll(".file").forEach((f) => f.classList.remove("active"));
         const activeFile = Array.from(document.querySelectorAll(".file")).find(
-          (f) => f.onclick.toString().includes(fileId)
+          (f) => f.onclick && f.onclick.toString().includes("'" + fileId + "'")
         );
         if (activeFile) activeFile.classList.add("active");
 
@@ -1048,6 +1104,7 @@
         const map = {
           readme: "README.md",
           about: "about.ts",
+          experience: "experience.ts",
           projects: "projects.json",
           settings: "settings.json",
           contact: "contact.css",
@@ -1106,61 +1163,38 @@
                <div class="projects-grid">
                  <div class="project-card">
                    <div class="project-header">
-                     <div class="project-title">Chatty Messaging Engine</div>
-                     <span class="tech-badge" style="background:#0e639c; color:white;">Socket.IO</span>
+                     <div class="project-title">Catering Business Platform</div>
+                     <span class="tech-badge" style="background:#0e639c; color:white;">Freelance</span>
                    </div>
                    <div class="tech-stack">
-                     <span class="tech-badge">Node</span>
-                     <span class="tech-badge">JWT</span>
-                     <span class="tech-badge">Zustand</span>
+                     <span class="tech-badge">JavaScript</span>
+                     <span class="tech-badge">Firebase</span>
+                     <span class="tech-badge">Admin Panel</span>
                    </div>
                    <div class="project-desc">
-                     <strong>Architecture:</strong> Event-Driven / Real-Time<br>
-                     Engineered a high-concurrency messaging system ensuring sub-100ms latency. Implemented stateless JWT authentication and optimized payload delivery.
+                     <strong>Problem:</strong> the owner needed a premium site she could manage herself.<br>
+                     Built a responsive site plus a custom admin panel on Firebase, so content is updated without a developer.
                    </div>
                    <div class="project-actions">
-                      <button class="btn-run btn-live" onclick="runProject('https://fullstack-chat-app-b454.onrender.com', 'Chatty Live')"><i class="fas fa-satellite-dish"></i> Live System</button>
-                      <button class="btn-run" onclick="runProject('https://github.com/shalevbd7/fullstack-chat-app', 'Chatty Code')"><i class="fas fa-code-branch"></i> Repository</button>
+                      <button class="btn-run btn-live" onclick="runProject('https://mayush-c0182.web.app', 'Catering Live')"><i class="fas fa-satellite-dish"></i> Live System</button>
                    </div>
                  </div>
 
                  <div class="project-card">
                    <div class="project-header">
-                     <div class="project-title">Fitness Analytics Platform</div>
-                     <span class="tech-badge" style="background:#238636; color:white;">REST API</span>
+                     <div class="project-title">Fertility Treatment Companion</div>
+                     <span class="tech-badge" style="background:#238636; color:white;">Independent</span>
                    </div>
                    <div class="tech-stack">
-                     <span class="tech-badge">React</span>
-                     <span class="tech-badge">Aggregation</span>
-                     <span class="tech-badge">MVC</span>
+                     <span class="tech-badge">Web App</span>
+                     <span class="tech-badge">Reminders</span>
+                     <span class="tech-badge">Timeline</span>
                    </div>
                    <div class="project-desc">
-                     <strong>Architecture:</strong> MVC / Scalable Schema<br>
-                     Developed a data-intensive platform utilizing complex aggregation pipelines for user progress tracking and dynamic visualization.
-                   </div>
-                   <div class="project-actions">
-                      <button class="btn-run btn-live" onclick="runProject('https://fitness-app-for-mobile.onrender.com', 'Fitness Live')"><i class="fas fa-satellite-dish"></i> Live System</button>
-                      <button class="btn-run" onclick="runProject('https://github.com/shalevbd7/fitness-app', 'Fitness Code')"><i class="fas fa-code-branch"></i> Repository</button>
+                     <strong>Problem:</strong> treatment protocols are complex and time-sensitive.<br>
+                     Built a live companion app with a personal timeline, medication reminders and stage-by-stage guidance.
                    </div>
                  </div>
-
-                 <div class="project-card">
-                    <div class="project-header">
-                      <div class="project-title">Enterprise Media System</div>
-                      <span class="tech-badge" style="border: 1px solid #d4d4d4;">N-Tier</span>
-                    </div>
-                    <div class="tech-stack">
-                     <span class="tech-badge">RBAC</span>
-                     <span class="tech-badge">Microservices</span>
-                   </div>
-                    <div class="project-desc">
-                      <strong>Architecture:</strong> Layered (Controller-Service-DAL)<br>
-                      Designed a secure content distribution system enforcing strict Role-Based Access Control (RBAC) and separation of concerns.
-                    </div>
-                    <div class="project-actions">
-                       <button class="btn-run" onclick="runProject('https://github.com/shalevbd7/movie-web', 'Movie Code')"><i class="fas fa-code-branch"></i> Repository</button>
-                    </div>
-                  </div>
                </div>
              </div>`;
           
@@ -1334,6 +1368,7 @@
         const files = [
           { name: "README.md", id: "readme" },
           { name: "about.ts", id: "about" },
+          { name: "experience.ts", id: "experience" },
           { name: "projects.json", id: "projects" },
           { name: "settings.json", id: "settings" },
           { name: "contact.css", id: "contact" },
